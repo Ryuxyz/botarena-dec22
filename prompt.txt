@@ -1,0 +1,1 @@
+Make.fun bounty watch — scan every 60 minutes for new bounties and work the eligible ones, on Tuan Muda's standing orders.
